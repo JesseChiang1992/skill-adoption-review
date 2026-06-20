@@ -13,6 +13,13 @@ A pre-install gate for deciding whether a newly discovered skill belongs in your
 
 **Platform-neutral.** "Skill" here means any add-on capability an agent loads — a Claude Code skill, a Codex / AGENTS.md instruction set, a Qoder rule, an MCP connector, a plugin. The wording below ("trigger", "context cost", "the agent") maps to whatever your tool calls the equivalent; the reasoning is the same regardless of harness.
 
+## Two governing principles
+
+Every judgment in this gate traces back to two priors. State them up front and apply them throughout — when a later step feels ambiguous, resolve it by returning to these:
+
+- **First principles over analogy.** Judge the skill from what it *fundamentally* does to the workflow — the job it serves, the bottleneck it touches, the cost it carries — not from how exciting, popular, or well-marketed it looks. Reason up from fundamentals; do not reason sideways from "everyone's using it" or "it has a lot of features."
+- **Occam's razor — do not multiply entities without necessity.** A new skill must justify its own existence. Absent a real, recurring need it uniquely meets, the default is *don't add it*. Every capability already loaded is one more thing to carry, maintain, and disambiguate; fewer, sharper tools beat a crowded toolbar. The burden of proof is on adoption, never on omission.
+
 ## Two failure modes this guards against
 
 **Excitement bias.** The user almost always arrives already wanting the thing. Running a "neutral" evaluation while that enthusiasm is in the room rationalizes *want* into *should*. So this review is **adversarial by construction**: build the strongest case *against* adoption and make the skill survive it. A neutral scorer in the presence of user excitement is a rubber stamp.
